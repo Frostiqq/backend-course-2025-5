@@ -1,0 +1,5 @@
+New-Item test.txt
+Add-Content test.txt "# Тестування методів`n"
+Add-Content test.txt "curl -X GET http://127.0.0.1:8000/200 --output cat.jpg`n"
+Add-Content test.txt "curl -X PUT --data-binary @cat.jpg http://127.0.0.1:8000/100`n"
+Add-Content test.txt "curl -X DELETE http://127.0.0.1:8000/100"
